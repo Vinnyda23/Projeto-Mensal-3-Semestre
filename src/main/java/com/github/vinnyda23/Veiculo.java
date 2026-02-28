@@ -57,7 +57,7 @@ public class Veiculo {
         this.valor = valor;
     }
 
-    public Veiculo(String estiloVeiculos, String modelo, String marca, String pecas, String ano, String cor, double valor) {
+    public Veiculo(String estiloVeiculos, String modelo, String marca, String categoria, String ano, String cor, double valor) {
         this.categoria = estiloVeiculos;
         this.modelo = modelo;
         this.marca = marca;
