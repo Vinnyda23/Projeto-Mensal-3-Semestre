@@ -9,7 +9,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);//aqui criamos nosso Scaner , parqa quando inseriroms algo no terminal ele ler, System in significa que via ler oque o usuario digitar
         Garagem garagem = new Garagem();
 
-        System.out.println("Cadatro de Veiculo");
+        System.out.println("Cadastro de Veiculo");
 
         System.out.println("Categoria: ");
         String categoria = sc.nextLine();// aqui ele armazena a categoria do veiculo, como "veiculo esporivo" , direto na String categoria de Veiculo
@@ -31,7 +31,7 @@ public class Main {
 
         Veiculo v = new Veiculo(categoria, modelo, marca, ano, cor, valor);
 
-        garagem.listarVeiculos(v);
+        garagem.adicionarVeiculos(v);
 
         System.out.println("\nVeiculos Cadastrados: ");
         garagem.listarVeiculos();
