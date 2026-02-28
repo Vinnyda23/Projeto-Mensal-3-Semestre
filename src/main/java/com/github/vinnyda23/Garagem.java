@@ -1,3 +1,5 @@
+package com.github.vinnyda23;
+
 import com.github.vinnyda23.Veiculo;
 
 

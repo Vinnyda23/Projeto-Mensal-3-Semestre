@@ -1,3 +1,4 @@
+import com.github.vinnyda23.Garagem;
 import com.github.vinnyda23.Veiculo;
 
 
@@ -26,14 +27,14 @@ public class Main {
         String cor = sc.nextLine();
 
         System.out.println("Valor: ");
-        String valor = sc.nextDouble(); // aqui usamos "nextDouble" pois o valor pode ser numero quebrado
+        double valor = sc.nextDouble(); // aqui usamos "nextDouble" pois o valor pode ser numero quebrado
 
         Veiculo v = new Veiculo(categoria, modelo, marca, ano, cor, valor);
 
         garagem.listarVeiculos(v);
 
         System.out.println("\nVeiculos Cadastrados: ");
-        garagem.listarVeiculos(v);
+        garagem.listarVeiculos();
 
         sc.close(); // aqui encerra o Scanner
 
